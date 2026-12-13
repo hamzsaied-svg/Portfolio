@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamza Sayed Mahmoud | 3D Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Hamza Sayed Mahmoud — 3D Designer & Architectural Visualizer based in Cairo, studying Information Systems. Interactive 360° work showcase & scroll-assembling 3D Snowman." />
+
+  <!-- Google Fonts: Merienda & Cairo (Arabic mode), Outfit & Cormorant Garamond (English mode) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Merienda:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Cashmere & Sapphire Blue Atmospheric Backdrop -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Hamza Sayed Mahmoud Home">
+        <span class="brand-monogram glass-3d">HSM</span>
+        <span class="brand-meta">
+          <strong class="brand-name" data-i18n="brandName">Hamza Sayed Mahmoud</strong>
+          <small class="brand-role" data-i18n="brandRole">3D Designer &amp; Visualizer</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#works" data-i18n="navWorks">360° Works</a>
+        <a href="#snowman-section" data-i18n="navSnowman">3D Snowman</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="social-pills" aria-label="Hamza Social Links">
+          <a class="icon-btn glass-3d" href="https://www.linkedin.com/in/hamza-sayed-814a8b401?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </a>
+          <a class="icon-btn glass-3d" href="https://www.instagram.com/hamza_._sayed?evlk=enkzYWE5M2M3NWoy" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
+          </a>
+          <a class="icon-btn glass-3d" href="mailto:eng.hamza.sayed@gmail.com" aria-label="Email Hamza" title="eng.hamza.sayed@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+
+        <button type="button" id="lang-toggle" class="lang-toggle glass-3d" aria-label="Switch language">
+          <span class="lang-badge">AR</span>
+          <span class="lang-label" data-i18n="langSwitchText">عربي</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn glass-3d" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#works" data-i18n="navWorks">360° Works</a>
+      <a href="#snowman-section" data-i18n="navSnowman">3D Snowman</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content reveal-up">
+        <div class="eyebrow-pill glass-3d-subtle">
+          <span class="pulse-dot"></span>
+          <span data-i18n="heroEyebrow">3D Visualization Portfolio · Cairo, Egypt</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="heroGreeting">Hamza Sayed Mahmoud</span>
+          <span class="accent-line" data-i18n="heroSubtitle">3D Designer &amp; Architectural Visualizer</span>
+        </h1>
+
+        <p class="hero-desc" data-i18n="heroDesc">
+          Cairo-based 3D Designer &amp; Information Systems student crafting photorealistic architectural interiors, warm lighting studies, and tactile materials — viewable in interactive 360°.
+        </p>
+
+        <div class="hero-badges">
+          <span class="info-chip glass-3d-subtle">
+            <span class="chip-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+            </span>
+            <span data-i18n="badgeLocation">Live in Cairo, Egypt</span>
+          </span>
+          <span class="info-chip glass-3d-subtle">
+            <span class="chip-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+            </span>
+            <span data-i18n="badgeStudy">Study Information Systems</span>
+          </span>
+          <span class="info-chip glass-3d-subtle">
+            <span class="chip-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15 6.04 7.5 12 10.85l5.96-3.35L12 4.15zM5 15.91l6 3.38v-6.71L5 9.21v6.7zm14 0v-6.7l-6 3.37v6.71l6-3.38z"/></svg>
+            </span>
+            <span data-i18n="badgeRole">3D Interior &amp; Architectural Visualization</span>
+          </span>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="#works" class="btn btn-primary glass-btn">
+            <span data-i18n="ctaWorks">Explore 360° Works</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="#contact" class="btn btn-outline glass-3d">
+            <span data-i18n="ctaContact">Contact Hamza</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Featured Hero Preview Card -->
+      <div class="hero-visual reveal-up" style="--delay: 120ms;">
+        <div class="hero-frame interactive-card" id="hero-showcase-card" role="button" tabindex="0" aria-label="Open featured 360 work">
+          <img src="./assets/works/work-01.jpg" alt="Crimson & Ivory Master Suite 3D Render" />
+          <div class="hero-frame-overlay">
+            <span class="tag-360 glass-3d">360° Interactive</span>
+            <div class="hero-frame-caption">
+              <strong data-i18n="heroFeaturedTitle">Crimson &amp; Ivory Master Suite</strong>
+              <span data-i18n="heroFeaturedHint">Click to launch 360° Interactive Viewer</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box interactive-card" tabindex="0">
+            <strong>15</strong>
+            <span data-i18n="statWorks">360° Works</span>
+          </div>
+          <div class="stat-box interactive-card" tabindex="0">
+            <strong>360°</strong>
+            <span data-i18n="statInteractive">Full Orbit</span>
+          </div>
+          <div class="stat-box interactive-card" tabindex="0">
+            <strong id="hero-snowman-pct">0%</strong>
+            <span data-i18n="statSnowman">Snowman Built</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace Layout: Clean Content Column + Dedicated Sticky Snowman Rail -->
+  <div class="container workspace-layout">
+    <main class="main-column">
+
+      <!-- About Section -->
+      <section id="about" class="content-section reveal-up">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="aboutKicker">Profile</span>
+          <h2 class="section-title" data-i18n="aboutTitle">About Hamza Sayed Mahmoud</h2>
+        </div>
+
+        <div class="about-cards-grid">
+          <article class="info-card interactive-card" tabindex="0">
+            <div class="info-card-icon glass-3d">01</div>
+            <h3 data-i18n="aboutCard1Title">3D Interior &amp; Architectural Craft</h3>
+            <p data-i18n="aboutCard1Body">
+              Specialized in photorealistic 3D interiors and architectural visualization with deep attention to marble veining, warm cove lighting, timber textures, and tailored textiles.
+            </p>
+          </article>
+
+          <article class="info-card interactive-card" tabindex="0">
+            <div class="info-card-icon glass-3d">02</div>
+            <h3 data-i18n="aboutCard2Title">Information Systems Background</h3>
+            <p data-i18n="aboutCard2Body">
+              Currently studying Information Systems, combining technical system thinking with artistic spatial composition and modern rendering pipelines.
+            </p>
+          </article>
+
+          <article class="info-card interactive-card" tabindex="0">
+            <div class="info-card-icon glass-3d">03</div>
+            <h3 data-i18n="aboutCard3Title">Cairo-Based Visual Identity</h3>
+            <p data-i18n="aboutCard3Body">
+              Based in Cairo, designing refined residential suites, luxury marble lobbies, and futuristic brand pavilions that balance warmth with architectural precision.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 360° Portfolio Gallery Section -->
+      <section id="works" class="content-section">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="worksKicker">Interactive Showcase</span>
+          <h2 class="section-title" data-i18n="worksTitle">Selected Works — 360° Experience</h2>
+          <p class="section-subtitle" data-i18n="worksSubtitle">
+            Click any work card to enter a smooth 360° interactive viewer. Drag to look around, zoom into material details, or switch between Panorama &amp; Spatial 360°.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter Portfolio Works">
+          <button type="button" class="filter-btn glass-3d-subtle active" data-filter="all" data-i18n="filterAll">All (15)</button>
+          <button type="button" class="filter-btn glass-3d-subtle" data-filter="bedroom" data-i18n="filterBedroom">Bedrooms</button>
+          <button type="button" class="filter-btn glass-3d-subtle" data-filter="hospitality" data-i18n="filterHospitality">Hospitality &amp; Retail</button>
+          <button type="button" class="filter-btn glass-3d-subtle" data-filter="living" data-i18n="filterLiving">Living Spaces</button>
+          <button type="button" class="filter-btn glass-3d-subtle" data-filter="details" data-i18n="filterDetails">Details &amp; Viewport</button>
+        </div>
+
+        <!-- Animated Portfolio Cards Grid -->
+        <div id="portfolio-grid" class="portfolio-grid" aria-live="polite"></div>
+      </section>
+
+      <!-- Dedicated Interactive Snowman Section -->
+      <section id="snowman-section" class="content-section reveal-up">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="snowKicker">Interactive Blender 3D Asset</span>
+          <h2 class="section-title" data-i18n="snowTitle">Scroll-Assembling Segmented Snowman</h2>
+          <p class="section-subtitle" data-i18n="snowSubtitle">
+            Built as 12 distinct 3D segments (snow spheres, cashmere scarf, top hat, twig arms, carrot nose, buttons, and eyes). As you scroll down the page, the pieces converge into place—and you can drag to rotate 360° or test assembly manually below.
+          </p>
+        </div>
+
+        <div class="snowman-feature-card">
+          <div class="snowman-stage-large">
+            <canvas id="snowman-canvas-inline" width="520" height="460" aria-label="Interactive 3D Segmented Snowman"></canvas>
+            <div class="stage-hint glass-3d-subtle" data-i18n="snowDragHint">Drag to rotate 360°</div>
+          </div>
+
+          <div class="snowman-controls-panel">
+            <div class="assembly-meter">
+              <div class="meter-head">
+                <span data-i18n="snowProgressLabel">Assembly Progress</span>
+                <strong id="inline-assembly-pct">0%</strong>
+              </div>
+              <div class="meter-track">
+                <div class="meter-fill" id="inline-assembly-bar"></div>
+              </div>
+            </div>
+
+            <div class="manual-slider-wrap">
+              <label for="snowman-manual-range" data-i18n="snowSliderLabel">Manual Piece Proximity:</label>
+              <input type="range" id="snowman-manual-range" min="0" max="100" value="0" />
+              <div class="slider-btns">
+                <button type="button" class="btn btn-sm btn-outline glass-3d" id="btn-explode-snow" data-i18n="btnExplode">Explode Parts</button>
+                <button type="button" class="btn btn-sm btn-primary glass-btn" id="btn-assemble-snow" data-i18n="btnAssemble">Assemble All</button>
+                <button type="button" class="btn btn-sm btn-outline glass-3d" id="btn-sync-scroll" data-i18n="btnSyncScroll">Sync to Scroll</button>
+              </div>
+            </div>
+
+            <div class="parts-legend">
+              <h3 data-i18n="partsTitle">Segmented 3D Components</h3>
+              <ul class="parts-list" id="snowman-parts-list"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Social Hub Section -->
+      <section id="contact" class="content-section reveal-up">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="contactKicker">Get In Touch</span>
+          <h2 class="section-title" data-i18n="contactTitle">Connect with Hamza Sayed Mahmoud</h2>
+          <p class="section-subtitle" data-i18n="contactSubtitle">
+            Available for 3D interior design, architectural visualization, and commercial renders. Tap any icon to reach his profile directly.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a class="contact-card interactive-card" href="mailto:eng.hamza.sayed@gmail.com">
+            <span class="contact-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </span>
+            <div>
+              <small data-i18n="contactEmailLabel">Email Address</small>
+              <strong>eng.hamza.sayed@gmail.com</strong>
+            </div>
+          </a>
+
+          <a class="contact-card interactive-card" href="https://www.linkedin.com/in/hamza-sayed-814a8b401?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </span>
+            <div>
+              <small>LinkedIn</small>
+              <strong data-i18n="contactLinkedinCta">Professional Profile — Hamza Sayed</strong>
+            </div>
+          </a>
+
+          <a class="contact-card interactive-card" href="https://www.instagram.com/hamza_._sayed?evlk=enkzYWE5M2M3NWoy" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon glass-3d">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
+            </span>
+            <div>
+              <small>Instagram</small>
+              <strong>@hamza_._sayed</strong>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Dedicated Sticky 3D Snowman Rail -->
+    <aside class="snowman-rail" aria-label="Scroll-assembling 3D Snowman">
+      <div class="rail-card interactive-card">
+        <div class="rail-header">
+          <span class="rail-title" data-i18n="railTitle">3D Snowman Assembly</span>
+          <span class="rail-pct glass-3d-subtle" id="rail-assembly-pct">0%</span>
+        </div>
+
+        <div class="rail-canvas-wrap">
+          <canvas id="snowman-canvas-rail" width="280" height="360" aria-label="Scroll-synced 3D Snowman"></canvas>
+        </div>
+
+        <div class="rail-progress-track">
+          <div class="rail-progress-fill" id="rail-assembly-bar"></div>
+        </div>
+
+        <p class="rail-status" id="rail-assembly-status" data-i18n="railStatusStart">Scroll down to assemble parts</p>
+        <a href="#snowman-section" class="rail-link glass-3d-subtle" data-i18n="railDetailsLink">Inspect &amp; Control 3D Model ↓</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Footer with Developer Credit (Mind Fastar — CEO MOHAMED KAREM) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-owner">
+        <strong>Hamza Sayed Mahmoud</strong>
+        <span data-i18n="footerOwnerDesc">3D Designer · Information Systems · Cairo, Egypt</span>
+        <div class="footer-social-row">
+          <a class="icon-btn glass-3d" href="https://www.linkedin.com/in/hamza-sayed-814a8b401?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </a>
+          <a class="icon-btn glass-3d" href="https://www.instagram.com/hamza_._sayed?evlk=enkzYWE5M2M3NWoy" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
+          </a>
+          <a class="icon-btn glass-3d" href="mailto:eng.hamza.sayed@gmail.com" aria-label="Email" title="eng.hamza.sayed@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-credit-box">
+        <p class="credit-title" data-i18n="footerCredit">Developed by Mind Fastar — CEO MOHAMED KAREM</p>
+        <div class="developer-actions">
+          <a class="dev-pill glass-3d phone-pill" href="tel:+201140351196" dir="ltr">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+            <span>+201140351196</span>
+          </a>
+
+          <a class="dev-pill glass-3d whatsapp-pill" href="https://wa.me/201140351196" target="_blank" rel="noopener noreferrer" aria-label="Chat with Mohamed Karem on WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.79 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.09 1.33 2.39 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/></svg>
+            <span data-i18n="devChatCta">Message Me Directly</span>
+          </a>
+
+          <a class="dev-pill glass-3d web-pill" id="mindfastar-web-link" href="https://wa.me/201140351196?text=Hello%20Mind%20Fastar%20-%20Mohamed%20Karem" target="_blank" rel="noopener noreferrer" aria-label="Mind Fastar Contact Portal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.08 16zm2.95-8H5.08a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.34.16-2h4.68c.09.66.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+            <span data-i18n="devWebsiteCta">Mind Fastar Portal</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen 360° Interactive Viewer Modal -->
+  <div id="viewer-360-modal" class="viewer-modal" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
+    <div class="viewer-backdrop" data-close-viewer></div>
+    <div class="viewer-shell">
+      <div class="viewer-topbar">
+        <div class="viewer-title-group">
+          <span class="viewer-badge glass-3d">360°</span>
+          <div>
+            <h2 id="viewer-title">Work Title</h2>
+            <p id="viewer-desc">Work description</p>
+          </div>
+        </div>
+
+        <div class="viewer-mode-tabs" role="group" aria-label="360 View Modes">
+          <button type="button" class="mode-tab active" id="mode-panorama" data-i18n="modePanorama">360° Panorama Tour</button>
+          <button type="button" class="mode-tab" id="mode-spatial" data-i18n="modeSpatial">360° Spatial Orbit</button>
+        </div>
+
+        <button type="button" class="viewer-close glass-3d" id="viewer-close-btn" aria-label="Close 360 viewer">✕</button>
+      </div>
+
+      <div class="viewer-stage" id="viewer-stage">
+        <canvas id="viewer-360-canvas"></canvas>
+
+        <div class="viewer-hud-top">
+          <span class="compass-pill glass-3d-subtle" id="viewer-compass">0° / 360°</span>
+          <span class="hint-pill glass-3d-subtle" data-i18n="viewerDragHint">Drag for 360° orbit · Scroll wheel to zoom</span>
+        </div>
+
+        <button type="button" class="viewer-nav glass-3d prev" id="viewer-prev" aria-label="Previous work">‹</button>
+        <button type="button" class="viewer-nav glass-3d next" id="viewer-next" aria-label="Next work">›</button>
+      </div>
+
+      <div class="viewer-bottombar">
+        <div class="viewer-controls">
+          <button type="button" class="ctrl-btn glass-3d-subtle active" id="btn-auto-orbit" data-i18n="btnAutoOrbit">Auto-Orbit</button>
+          <button type="button" class="ctrl-btn glass-3d-subtle" id="btn-zoom-in" aria-label="Zoom In">+</button>
+          <button type="button" class="ctrl-btn glass-3d-subtle" id="btn-zoom-out" aria-label="Zoom Out">−</button>
+          <button type="button" class="ctrl-btn glass-3d-subtle" id="btn-reset-view" data-i18n="btnResetView">Reset View</button>
+        </div>
+        <div class="viewer-counter" id="viewer-counter">1 / 15</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/viewer360.js"></script>
+  <script src="./js/snowman.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
