@@ -177,7 +177,7 @@ window.I18N = {
 window.PORTFOLIO_WORKS = [
   {
     id: 1,
-    src: './assets/works/work-01.jpg',
+    src: './work-01.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
@@ -191,7 +191,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 2,
-    src: './assets/works/work-02.jpg',
+    src: './work-02.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
@@ -205,7 +205,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 3,
-    src: './assets/works/work-03.jpg',
+    src: './work-03.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
@@ -219,7 +219,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 4,
-    src: './assets/works/work-04.jpg',
+    src: './work-04.jpg',
     category: 'details',
     tool: 'PBR · Relief Material',
     title: {
@@ -233,7 +233,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 5,
-    src: './assets/works/work-05.jpg',
+    src: './work-05.jpg',
     category: 'details',
     tool: 'PBR · Textile & Wood',
     title: {
@@ -247,7 +247,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 6,
-    src: './assets/works/work-06.jpg',
+    src: './work-06.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
@@ -261,7 +261,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 7,
-    src: './assets/works/work-07.jpg',
+    src: './work-07.jpg',
     category: 'hospitality',
     tool: '3ds Max · Corona',
     title: {
@@ -275,7 +275,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 8,
-    src: './assets/works/work-08.jpg',
+    src: './work-08.jpg',
     category: 'hospitality',
     tool: '3ds Max · Corona',
     title: {
@@ -289,7 +289,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 9,
-    src: './assets/works/work-09.jpg',
+    src: './work-09.jpg',
     category: 'living',
     tool: '3ds Max · Corona',
     title: {
@@ -303,7 +303,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 10,
-    src: './assets/works/work-10.jpg',
+    src: './work-10.jpg',
     category: 'living',
     tool: '3ds Max · Corona',
     title: {
@@ -317,7 +317,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 11,
-    src: './assets/works/work-11.jpg',
+    src: './work-11.jpg',
     category: 'living',
     tool: '3ds Max · Corona',
     title: {
@@ -331,7 +331,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 12,
-    src: './assets/works/work-12.jpg',
+    src: './work-12.jpg',
     category: 'details',
     tool: 'Corona Camera001 · Viewport',
     title: {
@@ -345,7 +345,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 13,
-    src: './assets/works/work-13.jpg',
+    src: './work-13.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
@@ -359,7 +359,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 14,
-    src: './assets/works/work-14.jpg',
+    src: './work-14.jpg',
     category: 'hospitality',
     tool: 'Commercial · Concept 3D',
     title: {
@@ -373,7 +373,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     id: 15,
-    src: './assets/works/work-15.jpg',
+    src: './work-15.jpg',
     category: 'bedroom',
     tool: '3ds Max · Corona',
     title: {
