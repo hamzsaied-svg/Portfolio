@@ -5,30 +5,30 @@
    ========================================================================== */
 
 :root {
-  --bg-void: #071328;
-  --bg-surface: #0d1f3f;
-  --bg-elevated: #142c56;
-  --bg-card: rgba(14, 33, 66, 0.72);
-  --bg-card-hover: rgba(22, 48, 92, 0.84);
+  --bg-void: #0a1d4e;
+  --bg-surface: #0f2968;
+  --bg-elevated: #163785;
+  --bg-card: rgba(14, 38, 96, 0.74);
+  --bg-card-hover: rgba(22, 54, 128, 0.86);
 
   --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.90);
-  --text-muted: rgba(255, 255, 255, 0.78);
+  --text-secondary: rgba(255, 255, 255, 0.94);
+  --text-muted: rgba(255, 255, 255, 0.84);
 
-  --cashmere: #d99aa8;
-  --cashmere-bright: #f0bcc7;
-  --cashmere-deep: #9c5968;
-  --cashmere-soft: rgba(217, 154, 168, 0.24);
+  --cashmere: #d95f8d;
+  --cashmere-bright: #f28eb3;
+  --cashmere-deep: #a83c67;
+  --cashmere-soft: rgba(217, 95, 141, 0.30);
 
-  --blue-accent: #4c8dff;
-  --blue-bright: #7cb0ff;
-  --blue-soft: rgba(76, 141, 255, 0.24);
+  --blue-accent: #2974ff;
+  --blue-bright: #6ca6ff;
+  --blue-soft: rgba(41, 116, 255, 0.32);
 
-  --border-subtle: rgba(255, 255, 255, 0.16);
-  --border-cashmere: rgba(240, 188, 199, 0.36);
+  --border-subtle: rgba(255, 255, 255, 0.24);
+  --border-cashmere: rgba(242, 142, 179, 0.56);
 
-  --shadow-card: 0 20px 46px rgba(3, 9, 22, 0.56);
-  --radius-sm: 0.6rem;
+  --shadow-card: 0 20px 48px rgba(4, 12, 38, 0.58);
+  --radius-sm: 0.65rem;
   --radius-md: 1rem;
   --radius-lg: 1.35rem;
   --transition-fast: 200ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -37,6 +37,7 @@
   --font-ar: 'Merienda', 'Cairo', system-ui, -apple-system, sans-serif;
   --font-en-body: 'Outfit', system-ui, -apple-system, sans-serif;
   --font-en-display: 'Cormorant Garamond', 'Outfit', Georgia, serif;
+  --font-ui-btn: 'Outfit', 'Cairo', system-ui, -apple-system, sans-serif;
 }
 
 *,
@@ -95,18 +96,18 @@ button {
   outline-offset: 3px;
 }
 
-/* ---------- Cashmere + Sapphire Blue Atmospheric Backdrop ---------- */
+/* ---------- Vivid Cashmere + Royal Cobalt Blue Backdrop ---------- */
 .ambient-bg {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: -1;
   background:
-    radial-gradient(ellipse 65% 55% at 10% 12%, rgba(217, 154, 168, 0.32), transparent 60%),
-    radial-gradient(ellipse 60% 50% at 90% 18%, rgba(76, 141, 255, 0.34), transparent 58%),
-    radial-gradient(ellipse 70% 55% at 78% 84%, rgba(217, 154, 168, 0.22), transparent 62%),
-    radial-gradient(ellipse 55% 45% at 18% 88%, rgba(56, 118, 232, 0.25), transparent 60%),
-    linear-gradient(155deg, #061024 0%, #0d2146 48%, #1d1a38 100%);
+    radial-gradient(ellipse 68% 58% at 8% 12%, rgba(217, 95, 141, 0.48), transparent 62%),
+    radial-gradient(ellipse 65% 55% at 92% 14%, rgba(41, 116, 255, 0.52), transparent 60%),
+    radial-gradient(ellipse 72% 58% at 82% 85%, rgba(217, 95, 141, 0.40), transparent 64%),
+    radial-gradient(ellipse 60% 50% at 15% 88%, rgba(41, 116, 255, 0.44), transparent 60%),
+    linear-gradient(155deg, #091d52 0%, #103282 46%, #242163 100%);
 }
 
 .container {
@@ -115,76 +116,93 @@ button {
 }
 
 /* ==========================================================================
-   3D Raised Frosted Glass Icons & Controls (Protruding Off the Screen)
+   Crystal-Clear 3D Raised Glass Icons & Buttons (Sharp White Letters)
    ========================================================================== */
 .glass-3d {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
   background: linear-gradient(
-    145deg,
-    rgba(255, 255, 255, 0.28) 0%,
-    rgba(217, 154, 168, 0.16) 48%,
-    rgba(76, 141, 255, 0.18) 100%
+    160deg,
+    rgba(255, 255, 255, 0.16) 0%,
+    rgba(217, 95, 141, 0.14) 50%,
+    rgba(41, 116, 255, 0.18) 100%
   );
-  backdrop-filter: blur(18px) saturate(170%);
-  -webkit-backdrop-filter: blur(18px) saturate(170%);
-  border-top: 1.5px solid rgba(255, 255, 255, 0.62);
-  border-inline-start: 1.5px solid rgba(255, 255, 255, 0.45);
-  border-inline-end: 1px solid rgba(255, 255, 255, 0.14);
-  border-bottom: 1.5px solid rgba(4, 10, 26, 0.55);
+  backdrop-filter: blur(14px) saturate(185%);
+  -webkit-backdrop-filter: blur(14px) saturate(185%);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.78);
+  border-inline-start: 1.5px solid rgba(255, 255, 255, 0.52);
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 2px solid rgba(6, 18, 54, 0.72);
   box-shadow:
-    0 12px 26px rgba(3, 9, 24, 0.55),
-    0 4px 12px rgba(76, 141, 255, 0.22),
-    inset 0 2px 3px rgba(255, 255, 255, 0.52),
-    inset 0 -3px 6px rgba(6, 14, 34, 0.42);
+    0 5px 0 rgba(7, 21, 62, 0.65),
+    0 12px 24px rgba(4, 12, 38, 0.55),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.58),
+    inset 0 -2px 4px rgba(6, 18, 54, 0.35);
   color: #ffffff;
-  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
-              background 220ms ease;
+  text-shadow: 0 1px 2px rgba(4, 12, 38, 0.45);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 200ms ease;
 }
 
 .glass-3d::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(125deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.06) 42%, transparent 65%);
+  z-index: -1;
+  background: linear-gradient(175deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.03) 42%, transparent 56%);
   pointer-events: none;
 }
 
+.glass-3d > * {
+  position: relative;
+  z-index: 1;
+}
+
 .glass-3d:hover {
-  transform: translateY(-4px) scale(1.06);
+  transform: translateY(-3px) scale(1.04);
+  border-top-color: #ffffff;
   box-shadow:
-    0 18px 34px rgba(3, 9, 24, 0.65),
-    0 6px 18px rgba(217, 154, 168, 0.36),
-    inset 0 2px 4px rgba(255, 255, 255, 0.68),
-    inset 0 -3px 6px rgba(6, 14, 34, 0.38);
+    0 7px 0 rgba(7, 21, 62, 0.68),
+    0 16px 30px rgba(4, 12, 38, 0.65),
+    0 0 18px rgba(242, 142, 179, 0.35),
+    inset 0 2px 2px rgba(255, 255, 255, 0.72);
 }
 
 .glass-3d:active {
-  transform: translateY(2px) scale(0.95);
+  transform: translateY(3px) scale(0.97);
   box-shadow:
-    0 4px 10px rgba(3, 9, 24, 0.55),
-    inset 0 2px 6px rgba(4, 10, 24, 0.45);
+    0 2px 0 rgba(7, 21, 62, 0.7),
+    0 5px 12px rgba(4, 12, 38, 0.52),
+    inset 0 2px 5px rgba(6, 16, 48, 0.45);
 }
 
 .glass-3d-subtle {
   position: relative;
+  isolation: isolate;
   background: linear-gradient(
-    145deg,
-    rgba(255, 255, 255, 0.16) 0%,
-    rgba(217, 154, 168, 0.10) 55%,
-    rgba(76, 141, 255, 0.12) 100%
+    160deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(41, 116, 255, 0.14) 100%
   );
-  backdrop-filter: blur(14px) saturate(150%);
-  -webkit-backdrop-filter: blur(14px) saturate(150%);
-  border-top: 1px solid rgba(255, 255, 255, 0.38);
-  border-inline-start: 1px solid rgba(255, 255, 255, 0.28);
-  border-inline-end: 1px solid rgba(255, 255, 255, 0.10);
-  border-bottom: 1px solid rgba(4, 10, 26, 0.45);
+  backdrop-filter: blur(12px) saturate(170%);
+  -webkit-backdrop-filter: blur(12px) saturate(170%);
+  border-top: 1px solid rgba(255, 255, 255, 0.52);
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.34);
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1.5px solid rgba(6, 18, 54, 0.62);
   box-shadow:
-    0 8px 18px rgba(3, 9, 24, 0.38),
-    inset 0 1px 2px rgba(255, 255, 255, 0.32);
+    0 3px 0 rgba(7, 21, 62, 0.55),
+    0 8px 18px rgba(4, 12, 38, 0.42),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
   color: #ffffff;
+  text-shadow: 0 1px 2px rgba(4, 12, 38, 0.4);
+}
+
+.glass-3d-subtle > * {
+  position: relative;
+  z-index: 1;
 }
 
 .glass-3d svg,
@@ -192,7 +210,25 @@ button {
   position: relative;
   z-index: 1;
   fill: #ffffff;
-  filter: drop-shadow(0 2px 4px rgba(4, 10, 26, 0.45));
+  filter: drop-shadow(0 2px 4px rgba(4, 12, 38, 0.45));
+}
+
+/* Crisp sharp typography on all buttons & pills */
+button,
+.btn,
+.filter-btn,
+.lang-toggle,
+.dev-pill,
+.ctrl-btn,
+.mode-tab,
+.btn-view-360,
+.tag-360,
+.badge-360,
+.badge-index {
+  font-family: var(--font-ui-btn);
+  line-height: 1.2;
+  letter-spacing: 0.015em;
+  -webkit-font-smoothing: antialiased;
 }
 
 /* ---------- Card Click Movement Animation ---------- */
@@ -425,19 +461,27 @@ button {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--cashmere) 0%, var(--blue-accent) 100%);
-  border-top: 1.5px solid rgba(255, 255, 255, 0.55);
-  border-bottom: 1.5px solid rgba(4, 10, 26, 0.45);
-  box-shadow: 0 12px 26px rgba(76, 141, 255, 0.32), inset 0 1px 2px rgba(255, 255, 255, 0.45);
+  background: linear-gradient(135deg, #df5c8e 0%, #6d5ce8 52%, #2974ff 100%);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.72);
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.45);
+  border-bottom: 2px solid rgba(6, 18, 54, 0.72);
+  box-shadow:
+    0 5px 0 rgba(7, 21, 62, 0.65),
+    0 14px 28px rgba(41, 116, 255, 0.42),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.52);
 }
 
 .btn-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 16px 34px rgba(217, 154, 168, 0.42);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow:
+    0 7px 0 rgba(7, 21, 62, 0.68),
+    0 18px 36px rgba(223, 92, 142, 0.48),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.65);
 }
 
 .btn-primary:active {
-  transform: translateY(1px) scale(0.97);
+  transform: translateY(3px) scale(0.97);
+  box-shadow: 0 2px 0 rgba(7, 21, 62, 0.7), 0 6px 14px rgba(41, 116, 255, 0.35);
 }
 
 /* ---------- Hero Section ---------- */
@@ -841,6 +885,7 @@ html[dir="rtl"] .info-chip {
   position: absolute;
   top: 0.75rem;
   inset-inline-start: 0.75rem;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -854,6 +899,7 @@ html[dir="rtl"] .info-chip {
   position: absolute;
   top: 0.75rem;
   inset-inline-end: 0.75rem;
+  z-index: 2;
   padding: 0.22rem 0.58rem;
   border-radius: var(--radius-sm);
   font-size: 0.72rem;
@@ -1445,6 +1491,14 @@ html[dir="rtl"] .stage-hint {
   font-size: 1.5rem;
   display: grid;
   place-items: center;
+}
+
+.viewer-nav:hover {
+  transform: translateY(calc(-50% - 3px)) scale(1.06);
+}
+
+.viewer-nav:active {
+  transform: translateY(calc(-50% + 2px)) scale(0.96);
 }
 
 .viewer-nav.prev {
